@@ -2,19 +2,22 @@
 
 Use this Codex skill to work with your Android phone over Wi-Fi using Android Debug Bridge (ADB). It can check device status, install or launch an APK, inspect app diagnostics, or transfer a specific file.
 
-## 1. Install the skill and ADB
+## 1. Install with one Codex prompt (preferred)
 
-1. Install [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) on the computer running Codex. Use Android Studio's SDK Manager or extract the standalone download.
-2. Add the `platform-tools` directory to your `PATH`. Open a new terminal and run `adb version`. Restart Codex if it was already running so it can see the updated `PATH`.
-3. Clone or download this repository. Create an `android-phone-adb` folder at one of the locations below and copy [SKILL.md](SKILL.md) into it.
+This guide covers **Windows 11 x64**. The skill uses ADB for phone tasks. **Phone Mirror** is an optional Windows viewer available as a separate download.
 
-   | Scope | Destination |
-   | --- | --- |
-   | Personal on Windows | `%USERPROFILE%\.agents\skills\android-phone-adb\SKILL.md` |
-   | Personal on macOS or Linux | `~/.agents/skills/android-phone-adb/SKILL.md` |
-   | One project | `<project>/.agents/skills/android-phone-adb/SKILL.md` |
+Open Codex on the Windows PC you want to use and paste this prompt.
 
-4. Open Codex. Select **android-phone-adb** in the skill picker or use `$android-phone-adb` in your prompt. If it doesn't appear, check the path and restart Codex. Keep one copy of the skill for your intended scope to avoid duplicate entries.
+> Install the `android-phone-adb` skill from https://github.com/DouglasOttoDavila/android-phone-adb. Its `SKILL.md` is at the repository root. Also set up Phone Mirror using the README. Check for missing prerequisites, download `PhoneMirror.exe` from GitHub Releases, verify its SHA-256 against the published scan report, and install it in `%LOCALAPPDATA%\Programs\PhoneMirror\`. Run the built-in Preview to verify it works, then guide me through enabling Wireless debugging and pairing my phone.
+
+Include the Phone Mirror request if you want the viewer installed. A request to install the skill alone installs the skill files. Codex needs local access to the PC and may ask you to approve prerequisite installs. On the phone, you enable Wireless debugging and open the pairing dialog. Enter the pairing code locally at the terminal prompt or pair through Android Studio.
+
+### Manual installation
+
+1. Install [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) using Android Studio's SDK Manager or the standalone download. Add `platform-tools` to your `PATH`, open a new terminal, and run `adb version`.
+2. Clone or download this repository. Copy [SKILL.md](SKILL.md) to `%USERPROFILE%\.agents\skills\android-phone-adb\SKILL.md` for personal use, or to `<project>/.agents/skills/android-phone-adb/SKILL.md` for one project.
+3. Open Codex and select **android-phone-adb** in the skill picker or use `$android-phone-adb` in a prompt. Restart Codex if it was open when you updated `PATH` or if the skill does not appear.
+4. For the optional viewer, follow [Install and run the viewer](#install-and-run-the-viewer).
 
 [Codex skill documentation](https://learn.chatgpt.com/docs/build-skills)
 
