@@ -56,6 +56,10 @@ If the connection fails, check that Wireless debugging is still on, both devices
 | --- | --- |
 | <img src="docs/phone-mirror-ready.png" width="240" alt="Phone Mirror controls with an empty address field"> | <img src="docs/phone-mirror-preview.png" width="240" alt="Phone Mirror playing its built-in color-bar sample"> |
 
+### Live demo
+
+https://github.com/user-attachments/assets/f9880125-d4d4-4291-9178-749950a7b1bc
+
 ### Install and run the viewer
 
 1. On **Windows 11 x64**, install the x64 **.NET 10 Desktop Runtime** and Android Platform-Tools. [Microsoft .NET downloads](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) · [Android Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
